@@ -1,0 +1,6 @@
+{
+    "steps":[
+            {"operation": "remove_duplicates", "params": {}},
+            {"operation": "to_csv", "params": {"filename": "cleaned_data.csv"}}
+    ]
+    }
